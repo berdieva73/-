@@ -1,0 +1,8 @@
+{
+  "name": "САЛТАНАТ — Автордук торттор ательеси",
+  "description": "Бишкектеги премиум класстагы автордук торттор, үлпөт торттору жана жеке буйрутма боюнча кондитердик үй.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
